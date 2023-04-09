@@ -1496,7 +1496,7 @@
 			}
 		},
 		"sit": {
-			"animation_length": 13.44,
+			"loop": true,
 			"bones": {
 				"entity": {
 					"position": {
@@ -1505,12 +1505,7 @@
 				},
 				"leg": {
 					"rotation": {
-						"0.0": {
-							"vector": [-82.5, 0, 0]
-						},
-						"13.44": {
-							"vector": [-85, 0, 0]
-						}
+						"vector": [-82.5, 0, 0]
 					}
 				},
 				"leg2": {
