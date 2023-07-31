@@ -2965,6 +2965,74 @@
 				}
 			}
 		},
+		"fly5": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"leg": {
+					"rotation": {
+						"vector": ["10-math.cos(-80+query.anim_time*360)*5", 0, -10]
+					},
+					"position": {
+						"vector": [0, 1, -1]
+					}
+				},
+				"leg2": {
+					"rotation": {
+						"vector": ["5-math.cos(-80+query.anim_time*360)*5", 0, 0]
+					},
+					"position": {
+						"vector": [0, 1, -1]
+					}
+				},
+				"entity": {
+					"rotation": {
+						"vector": ["-2.5+math.cos(-40+query.anim_time*360)*2.5", 0, 0]
+					},
+					"position": {
+						"vector": [0, "3+math.cos(query.anim_time*360)*0.5", 0]
+					}
+				},
+				"wing": {
+					"rotation": {
+						"vector": ["25+math.cos(-80+query.anim_time*360)*25", "-50+math.cos(-40+query.anim_time*360)*10", "25-math.cos(query.anim_time*360)*50"]
+					}
+				},
+				"head": {
+					"rotation": {
+						"vector": ["math.cos(-80+query.anim_time*360)*2.5", 0, 0]
+					}
+				},
+				"bone": {
+					"rotation": {
+						"vector": ["-20+math.cos(-120+query.anim_time*360)*10", 0, 0]
+					},
+					"position": {
+						"vector": [0, -3, -0.25]
+					}
+				},
+				"bone3": {
+					"rotation": {
+						"vector": [0, "-5-math.cos(query.anim_time*360)*50", 0]
+					}
+				},
+				"arm2": {
+					"rotation": {
+						"vector": [0, 0, 37.5]
+					}
+				},
+				"arm": {
+					"rotation": {
+						"vector": [0, 0, -37.5]
+					}
+				},
+				"wing2": {
+					"rotation": {
+						"vector": ["25+math.cos(-80+query.anim_time*360)*25", "50-math.cos(-40+query.anim_time*360)*10", "-25+math.cos(query.anim_time*360)*50"]
+					}
+				}
+			}
+		},
 		"sit": {
 			"loop": true,
 			"bones": {
@@ -3136,6 +3204,41 @@
 				"body": {
 					"rotation": {
 						"vector": [-5, 0, 0]
+					}
+				}
+			}
+		},
+		"sit9": {
+			"loop": true,
+			"bones": {
+				"entity": {
+					"position": {
+						"vector": [0, -6, 0]
+					}
+				},
+				"leg": {
+					"rotation": {
+						"vector": [-82.5, 0, 0]
+					}
+				},
+				"leg2": {
+					"rotation": {
+						"vector": [-82.5, 0, 0]
+					}
+				},
+				"body": {
+					"rotation": {
+						"vector": [-5, 0, 0]
+					}
+				},
+				"preleg": {
+					"rotation": {
+						"vector": [15, 0, 0]
+					}
+				},
+				"preleg2": {
+					"rotation": {
+						"vector": [10, 0, 0]
 					}
 				}
 			}
