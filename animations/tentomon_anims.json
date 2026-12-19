@@ -5,7 +5,7 @@
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
-				"entity": {
+				"tentomon": {
 					"rotation": ["32.5-3*(math.sin(q.anim_time*90*4-50))*2", "3*(math.sin(q.anim_time*90*2))*2", "-3*(math.sin(q.anim_time*90*2))*2"],
 					"position": ["2*(math.cos(q.anim_time*90*2))*2", "2.7613821082-1*(math.sin(q.anim_time*90*4))*2", 0.61218]
 				},
@@ -168,7 +168,7 @@
 			"loop": true,
 			"animation_length": 4,
 			"bones": {
-				"entity": {
+				"tentomon": {
 					"rotation": [67.5, 0, 0],
 					"position": [0, -5, 0]
 				},
@@ -205,7 +205,7 @@
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
-				"entity": {
+				"tentomon": {
 					"position": [0, -4, 0]
 				},
 				"left_leg": {
@@ -334,7 +334,7 @@
 			"loop": true,
 			"animation_length": 1.7895,
 			"bones": {
-				"entity": {
+				"tentomon": {
 					"position": {
 						"0.0": {
 							"post": [0, 0, 0],

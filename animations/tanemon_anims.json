@@ -141,34 +141,6 @@
 				}
 			}
 		},
-		"sleep": {
-			"loop": true,
-			"animation_length": 4,
-			"bones": {
-				"entity": {
-					"rotation": [0, 0, 0],
-					"position": [0, 0, 0]
-				},
-				"left_leg": {
-					"rotation": [-10, 0, 0]
-				},
-				"right_leg": {
-					"rotation": [17.5, 0, 0]
-				},
-				"bone": {
-					"scale": 1
-				},
-				"stem": {
-					"rotation": [0, 0, "4*(math.sin(q.anim_time*180*0.5))*2"]
-				},
-				"right_leaf": {
-					"rotation": [0, 0, "4*(math.sin(q.anim_time*180*0.5-50))*2"]
-				},
-				"left_leaf": {
-					"rotation": [0, 0, "4*(math.sin(q.anim_time*180*0.5-50))*2"]
-				}
-			}
-		},
 		"attack": {
 			"loop": true,
 			"animation_length": 1,
@@ -384,6 +356,37 @@
 				},
 				"bone": {
 					"position": [0, 0, 1]
+				}
+			}
+		},
+		"sleep": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"entity": {
+					"rotation": [0, 0, 0],
+					"position": [0, 0, 0]
+				},
+				"left_leg": {
+					"rotation": [-10, 0, 0]
+				},
+				"right_leg": {
+					"rotation": [17.5, 0, 0]
+				},
+				"bone": {
+					"scale": 1
+				},
+				"stem": {
+					"rotation": [0, 0, "4*(math.sin(q.anim_time*180*0.5))*2"]
+				},
+				"right_leaf": {
+					"rotation": [0, 0, "4*(math.sin(q.anim_time*180*0.5-50))*2"]
+				},
+				"left_leaf": {
+					"rotation": [0, 0, "4*(math.sin(q.anim_time*180*0.5-50))*2"]
+				},
+				"tanemon": {
+					"position": [0, -7, 0]
 				}
 			}
 		}
