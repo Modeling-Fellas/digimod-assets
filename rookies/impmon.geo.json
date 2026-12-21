@@ -303,6 +303,12 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "arm2",
+					"pivot": [-8.37, 8.9, -2.4],
+					"rotation": [0, -27.5, 0]
+				},
+				{
 					"name": "leg",
 					"parent": "entity",
 					"pivot": [1.975, 8, 0],
