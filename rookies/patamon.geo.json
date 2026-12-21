@@ -26,6 +26,12 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "body",
+					"pivot": [0, 1.16, -8.79],
+					"rotation": [0, -90, 0]
+				},
+				{
 					"name": "wing",
 					"parent": "body",
 					"pivot": [4.92, 13.04639, -5.00357],

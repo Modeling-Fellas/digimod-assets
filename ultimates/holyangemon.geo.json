@@ -109,6 +109,12 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "forearm2",
+					"pivot": [6.5, 23.88, -12.13],
+					"rotation": [-29.7, -30.7, 5.6]
+				},
+				{
 					"name": "wing",
 					"parent": "torso",
 					"pivot": [1, 29.25, 3.75],

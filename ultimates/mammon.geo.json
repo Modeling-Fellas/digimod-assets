@@ -139,6 +139,12 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "tip",
+					"pivot": [0, 2.26, -33.23],
+					"rotation": [56.2, -56.3, -90]
+				},
+				{
 					"name": "tail",
 					"parent": "body",
 					"pivot": [0, 42.10428, 20.45314],

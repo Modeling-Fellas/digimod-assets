@@ -155,6 +155,12 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "elbow2",
+					"pivot": [9.8, 17, -1.9],
+					"rotation": [-6.3, -27.4, -19.6]
+				},
+				{
 					"name": "head",
 					"parent": "body",
 					"pivot": [0, 34.75373, 1.91566],
