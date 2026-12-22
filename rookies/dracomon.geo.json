@@ -77,6 +77,12 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "arm2",
+					"pivot": [-6.65, 8.97, -7.9],
+					"rotation": [-6.3, -27.4, -19.6]
+				},
+				{
 					"name": "tail",
 					"parent": "body",
 					"pivot": [0, 8.5, 3],

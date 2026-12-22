@@ -155,6 +155,12 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "hand2",
+					"pivot": [11.59, 11.56, -1.72],
+					"rotation": [41.6, -32.9, -37.8]
+				},
+				{
 					"name": "scythe",
 					"parent": "hand2",
 					"pivot": [8.19703, 13.504, -0.44783],
