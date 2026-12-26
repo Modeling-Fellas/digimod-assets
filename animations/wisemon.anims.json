@@ -1,0 +1,50 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"sit": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"wisemon": {
+					"position": [0, -6, 0]
+				},
+				"left_orb": {
+					"position": [0, "0.5*(math.sin(query.anim_time*90*2-100))*2", 0]
+				},
+				"right_orb": {
+					"position": [0, "0.5*(math.sin(query.anim_time*90*2-100))*2", 0]
+				},
+				"left_rings": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.0": [0, 360, 0]
+					}
+				},
+				"right_rings": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"2.0": [0, -360, 0]
+					}
+				},
+				"sleep": {
+					"scale": 0
+				},
+				"left_foot": {
+					"rotation": [-45, 0, 0]
+				},
+				"right_foot": {
+					"rotation": [-45, 0, 0]
+				},
+				"wisedmon": {
+					"position": [0, -4, 0]
+				},
+				"right_arm": {
+					"rotation": [0, 0, 0]
+				},
+				"right_sleeve": {
+					"rotation": [0, 0, 0]
+				}
+			}
+		}
+	}
+}
