@@ -1,76 +1,6 @@
 {
 	"format_version": "1.8.0",
 	"animations": {
-		"pose": {
-			"loop": true,
-			"bones": {
-				"neck": {
-					"rotation": [-22.5, 0, 0],
-					"position": [0, -0.75, -1.29904]
-				},
-				"head": {
-					"rotation": [72.5, 0, 0]
-				},
-				"jaw": {
-					"rotation": [-5, 0, 0]
-				},
-				"entity": {
-					"rotation": [-30, 0, 0],
-					"position": [0, 29.5, -5]
-				},
-				"body": {
-					"rotation": [-47.5, 0, 0]
-				},
-				"bone": {
-					"rotation": [-32.26271, 0, 0],
-					"position": [0, 0.02523, -1.20106]
-				},
-				"bone2": {
-					"rotation": [47.5, 0, 0],
-					"position": [0, -0.24449, -0.50272]
-				},
-				"bone3": {
-					"rotation": [47.5, 0, 0]
-				},
-				"left_fin3": {
-					"rotation": [0, 0, -10]
-				},
-				"bone4": {
-					"rotation": [33.7424, 14.6914, 9.61518],
-					"position": [-0.00617, 0.24374, 0.05524]
-				},
-				"bone5": {
-					"rotation": [5.76863, 29.8742, 2.88066]
-				},
-				"bone6": {
-					"rotation": [14.35885, 29.21893, 7.12284]
-				},
-				"bone7": {
-					"rotation": [26.82396, 31.99975, 15.00046]
-				},
-				"bone8": {
-					"rotation": [15.34721, 12.06754, 3.28396]
-				},
-				"left_fin": {
-					"rotation": [0, 0, -40]
-				},
-				"left_fin2": {
-					"rotation": [0, 0, -15]
-				},
-				"sleep": {
-					"scale": 0.9
-				},
-				"right_fin3": {
-					"rotation": [0, 0, 10]
-				},
-				"right_fin2": {
-					"rotation": [0, 0, 15]
-				},
-				"right_fin": {
-					"rotation": [0, 0, 40]
-				}
-			}
-		},
 		"idle": {
 			"loop": true,
 			"animation_length": 2,
@@ -79,7 +9,7 @@
 					"rotation": ["-22.5+1.5*(math.sin(query.anim_time*90*2))*2", 0, 0],
 					"position": [0, -0.75, -1.29904]
 				},
-				"head": {
+				"skull": {
 					"rotation": ["72.5-3.5*(math.sin(query.anim_time*90*2-50))*2", 0, 0]
 				},
 				"jaw": {
@@ -150,7 +80,7 @@
 					"rotation": ["-22.5+2.5*(math.sin(query.anim_time*90*2-50))*2", 0, 0],
 					"position": [0, -0.75, -1.29904]
 				},
-				"head": {
+				"skull": {
 					"rotation": [72.5, 0, 0]
 				},
 				"jaw": {
@@ -221,15 +151,12 @@
 				}
 			}
 		},
-		"fly": {
+		"swim": {
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
 				"entity": {
 					"position": ["-3*(math.sin(query.anim_time*90*2+50))*1", -6, 0]
-				},
-				"head": {
-					"rotation": [0, "-8*(math.sin(query.anim_time*90*2+50))*1", 0]
 				},
 				"jaw": {
 					"rotation": [0, 0, 0]
@@ -257,6 +184,9 @@
 				},
 				"neck": {
 					"rotation": [0, "-16*(math.sin(query.anim_time*90*2))*1", 0]
+				},
+				"skull": {
+					"rotation": [0, "-8*(math.sin(query.anim_time*90*2+50))*1", 0]
 				},
 				"sleep": {
 					"scale": [0.9, 1, 1]
@@ -298,7 +228,7 @@
 					"rotation": ["-22.5+1.5*(math.sin(query.anim_time*90*1))*2", 0, 0],
 					"position": [0, -0.75, -1.29904]
 				},
-				"head": {
+				"skull": {
 					"rotation": ["72.5+1.5*(math.sin(query.anim_time*90*1-50))*2", 0, 0]
 				},
 				"jaw": {
@@ -368,9 +298,6 @@
 					"rotation": [0, 0, 0],
 					"position": [20, -7, -1]
 				},
-				"head": {
-					"rotation": [0, 20, 0]
-				},
 				"jaw": {
 					"rotation": [-20, 0, 0]
 				},
@@ -401,6 +328,9 @@
 				},
 				"neck": {
 					"rotation": [0, 27.5, 0]
+				},
+				"skull": {
+					"rotation": [0, 20, 0]
 				},
 				"sleep": {
 					"scale": 1
@@ -451,7 +381,7 @@
 						"1.0": [0, -0.75, -1.29904]
 					}
 				},
-				"head": {
+				"skull": {
 					"rotation": {
 						"0.0": [72.5, 0, 0],
 						"0.25": {
@@ -768,7 +698,7 @@
 						"1.5": [0, -0.75, -1.29904]
 					}
 				},
-				"head": {
+				"skull": {
 					"rotation": {
 						"0.0": [72.5, 0, 0],
 						"0.2083": {

@@ -7,7 +7,7 @@
 				"texture_width": 150,
 				"texture_height": 88,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 4.5,
+				"visible_bounds_height": 4,
 				"visible_bounds_offset": [0, 1.75, 0]
 			},
 			"bones": [
@@ -119,7 +119,7 @@
 					]
 				},
 				{
-					"name": "leg",
+					"name": "leg2",
 					"parent": "entity",
 					"pivot": [-2.5, 17, 0.5],
 					"cubes": [
@@ -128,7 +128,7 @@
 				},
 				{
 					"name": "foreleg",
-					"parent": "leg",
+					"parent": "leg2",
 					"pivot": [-2.5, 6.75, 1.5],
 					"cubes": [
 						{"origin": [-4.5, 2.75, -2], "size": [4, 5, 5], "inflate": -0.01, "uv": [72, 70], "mirror": true},
@@ -136,7 +136,7 @@
 					]
 				},
 				{
-					"name": "leg2",
+					"name": "leg",
 					"parent": "entity",
 					"pivot": [2.5, 17, 0.5],
 					"cubes": [
@@ -145,12 +145,18 @@
 				},
 				{
 					"name": "foreleg2",
-					"parent": "leg2",
+					"parent": "leg",
 					"pivot": [2.5, 6.75, 1.5],
 					"cubes": [
 						{"origin": [0.5, 2.75, -2], "size": [4, 5, 5], "inflate": -0.01, "uv": [72, 70]},
 						{"origin": [0, 0, -6.9], "size": [5, 3, 10], "inflate": -0.1, "uv": [82, 70]}
 					]
+				},
+				{
+					"name": "item_hand",
+					"parent": "forearm2",
+					"pivot": [-6.6, 26.91, -11.75],
+					"rotation": [-88.9, -39.9, 17.6]
 				}
 			]
 		}

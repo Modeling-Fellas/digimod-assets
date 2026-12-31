@@ -7,8 +7,8 @@
 				"texture_width": 91,
 				"texture_height": 43,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 4.5,
-				"visible_bounds_offset": [0, 1.75, 0]
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.5, 0]
 			},
 			"bones": [
 				{
@@ -36,7 +36,7 @@
 					]
 				},
 				{
-					"name": "antenna",
+					"name": "antena",
 					"parent": "body",
 					"pivot": [-0.04423, 30.44363, 5.70924],
 					"cubes": [
@@ -45,7 +45,7 @@
 					]
 				},
 				{
-					"name": "arm",
+					"name": "arm2",
 					"parent": "body",
 					"pivot": [-6.24235, 29.4407, 3.38399],
 					"rotation": [12.5, 0, 0],
@@ -55,8 +55,8 @@
 					]
 				},
 				{
-					"name": "forearm",
-					"parent": "arm",
+					"name": "forearm2",
+					"parent": "arm2",
 					"pivot": [-7.69597, 21.89728, 3.38399],
 					"rotation": [-20, 0, 0],
 					"cubes": [
@@ -65,8 +65,8 @@
 					]
 				},
 				{
-					"name": "glove",
-					"parent": "forearm",
+					"name": "glove2",
+					"parent": "forearm2",
 					"pivot": [-8.63928, 13.66809, 3.44803],
 					"rotation": [5, 0, 0],
 					"cubes": [
@@ -75,7 +75,7 @@
 					]
 				},
 				{
-					"name": "arm2",
+					"name": "arm",
 					"parent": "body",
 					"pivot": [6.24235, 29.4407, 3.38399],
 					"rotation": [12.5, 0, 0],
@@ -85,8 +85,8 @@
 					]
 				},
 				{
-					"name": "forearm2",
-					"parent": "arm2",
+					"name": "forearm",
+					"parent": "arm",
 					"pivot": [7.69597, 21.89728, 3.38399],
 					"rotation": [-20, 0, 0],
 					"cubes": [
@@ -95,8 +95,8 @@
 					]
 				},
 				{
-					"name": "glove2",
-					"parent": "forearm2",
+					"name": "glove",
+					"parent": "forearm",
 					"pivot": [8.63928, 13.66809, 3.44803],
 					"rotation": [5, 0, 0],
 					"cubes": [
@@ -105,7 +105,7 @@
 					]
 				},
 				{
-					"name": "leg",
+					"name": "leg2",
 					"parent": "entity",
 					"pivot": [-2.5, 16.10589, 2.97001],
 					"cubes": [
@@ -114,13 +114,19 @@
 					]
 				},
 				{
-					"name": "leg2",
+					"name": "leg",
 					"parent": "entity",
 					"pivot": [2.5, 16.10589, 2.97001],
 					"cubes": [
 						{"origin": [1, 2.10589, 0.97001], "size": [4, 15, 4], "uv": [34, 4]},
 						{"origin": [0, 0.10589, -6.47999], "size": [6, 3, 12], "inflate": -0.01, "uv": [38, 11]}
 					]
+				},
+				{
+					"name": "item_hand",
+					"parent": "glove2",
+					"pivot": [-8.99, 12.08, 0.72],
+					"rotation": [-3.7, -26.5, -20.8]
 				}
 			]
 		}

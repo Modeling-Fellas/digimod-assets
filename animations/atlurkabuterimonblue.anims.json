@@ -296,6 +296,68 @@
 				}
 			}
 		},
+		"fly": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"atlurkabuterimon": {
+					"position": [0, "1*(math.sin(query.anim_time*90*2-150))", 0]
+				},
+				"leftleg": {
+					"rotation": [-2.1999, -6.3169, 2.5859]
+				},
+				"torso": {
+					"rotation": ["-5*(math.sin(query.anim_time*90*2))", 0, 0]
+				},
+				"mouth": {
+					"rotation": ["5*(math.sin(query.anim_time*90*4))", 0, 0]
+				},
+				"leftarm": {
+					"rotation": [-34.4397, "-15.7401+9*(math.sin(query.anim_time*90*2-100))", 15.3076]
+				},
+				"leftforearm": {
+					"rotation": [0, 0, "-10*(math.sin(query.anim_time*90*2))"]
+				},
+				"leftthigh": {
+					"rotation": [20, 0, 0]
+				},
+				"leftfoot": {
+					"rotation": [15, 0, 0]
+				},
+				"rightleg": {
+					"rotation": [-2.1999, 6.3169, -2.5859]
+				},
+				"rightthigh": {
+					"rotation": [20, 0, 0]
+				},
+				"rightfoot": {
+					"rotation": [15, 0, 0]
+				},
+				"rightarm": {
+					"rotation": [-34.4397, "15.7401-9*(math.sin(query.anim_time*90*2-100))", -15.3076]
+				},
+				"rightforearm": {
+					"rotation": [0, 0, "10*(math.sin(query.anim_time*90*2))"]
+				},
+				"rightarm2": {
+					"rotation": [-24.9164, -2.1109, "-49.5336+3*(math.sin(query.anim_time*90*2))"]
+				},
+				"rightforearm2": {
+					"rotation": [0, 0, "7*(math.sin(query.anim_time*90*2-50))"]
+				},
+				"leftarm2": {
+					"rotation": [-24.9164, 2.1109, "49.5336-3*(math.sin(query.anim_time*90*2))"]
+				},
+				"leftforearm2": {
+					"rotation": [0, 0, "-7*(math.sin(query.anim_time*90*2-50))"]
+				},
+				"fire": {
+					"rotation": [30, 0, 0],
+					"position": [0, -3.41747, -1.49103],
+					"scale": ["0.7+0.1*(math.sin(query.anim_time*90*16-100))", "1+0.5*(math.sin(query.anim_time*90*16))", "0.6+0.1*(math.sin(query.anim_time*90*16-100))"]
+				}
+			}
+		},
 		"attack": {
 			"loop": true,
 			"animation_length": 1.25,

@@ -1,27 +1,6 @@
 {
 	"format_version": "1.8.0",
 	"animations": {
-		"pose": {
-			"loop": true,
-			"animation_length": 2,
-			"bones": {
-				"calamaramon": {
-					"position": [0, 14, 0]
-				},
-				"mantlerotation -10": {
-					"rotation": [-4, 0, 0]
-				},
-				"tiprotation -80": {
-					"rotation": [-72.5, 0, 0]
-				},
-				"left_tentacletip2": {
-					"rotation": [2.0482, -1.4335, 34.9743]
-				},
-				"right_tentacletip2": {
-					"rotation": [2.0482, 1.4335, -34.9743]
-				}
-			}
-		},
 		"idle": {
 			"loop": true,
 			"animation_length": 2,
@@ -136,11 +115,7 @@
 					"position": [0, "12+2*(math.cos(query.anim_time*90*2))*1", 0]
 				},
 				"left_humanarm": {
-					"rotation": [
-						"-0.1902-2*(math.cos(query.anim_time*90*2-50))*1",
-						"2*(math.cos(query.anim_time*90*2-50))*1",
-						"-22.4806-10*(math.cos(query.anim_time*90*2-150))*1"
-					]
+					"rotation": ["-0.1902-2*(math.cos(query.anim_time*90*2-50))*1", "2*(math.cos(query.anim_time*90*2-50))*1", "-22.4806-10*(math.cos(query.anim_time*90*2-150))*1"]
 				},
 				"left_gauntlet": {
 					"rotation": ["5*(math.cos(query.anim_time*90*2-50))*1", 0, 0]
@@ -233,11 +208,7 @@
 					"rotation": ["-5*(math.cos(query.anim_time*90*2-100))*1", 0, 0]
 				},
 				"right_humanarm": {
-					"rotation": [
-						"-0.1902-2*(math.cos(query.anim_time*90*2-50))*1",
-						"-2*(math.cos(query.anim_time*90*2-50))*1",
-						"22.4806+10*(math.cos(query.anim_time*90*2-150))*1"
-					]
+					"rotation": ["-0.1902-2*(math.cos(query.anim_time*90*2-50))*1", "-2*(math.cos(query.anim_time*90*2-50))*1", "22.4806+10*(math.cos(query.anim_time*90*2-150))*1"]
 				},
 				"right_gauntlet": {
 					"rotation": ["5*(math.cos(query.anim_time*90*2-50))*1", 0, 0]
@@ -253,11 +224,7 @@
 					"position": [0, "12+2*(math.cos(query.anim_time*90*2))*1", 0]
 				},
 				"left_humanarm": {
-					"rotation": [
-						"-0.1902-2*(math.cos(query.anim_time*90*2-50))*1",
-						"2*(math.cos(query.anim_time*90*2-50))*1",
-						"-22.4806-10*(math.cos(query.anim_time*90*2-150))*1"
-					]
+					"rotation": ["-0.1902-2*(math.cos(query.anim_time*90*2-50))*1", "2*(math.cos(query.anim_time*90*2-50))*1", "-22.4806-10*(math.cos(query.anim_time*90*2-150))*1"]
 				},
 				"left_gauntlet": {
 					"rotation": ["5*(math.cos(query.anim_time*90*2-50))*1", 0, 0]
@@ -350,11 +317,7 @@
 					"rotation": ["-5*(math.cos(query.anim_time*90*2-100))*1", 0, 0]
 				},
 				"right_humanarm": {
-					"rotation": [
-						"-0.1902-2*(math.cos(query.anim_time*90*2-50))*1",
-						"-2*(math.cos(query.anim_time*90*2-50))*1",
-						"22.4806+10*(math.cos(query.anim_time*90*2-150))*1"
-					]
+					"rotation": ["-0.1902-2*(math.cos(query.anim_time*90*2-50))*1", "-2*(math.cos(query.anim_time*90*2-50))*1", "22.4806+10*(math.cos(query.anim_time*90*2-150))*1"]
 				},
 				"right_gauntlet": {
 					"rotation": ["5*(math.cos(query.anim_time*90*2-50))*1", 0, 0]

@@ -26,6 +26,17 @@
 					]
 				},
 				{
+					"name": "item_hand",
+					"parent": "body",
+					"pivot": [0.12, 12.79, -27.24],
+					"rotation": [-86.3, -86.2, 90]
+				},
+				{
+					"name": "seat",
+					"parent": "body",
+					"pivot": [0, 20.85, 1.17]
+				},
+				{
 					"name": "leg",
 					"parent": "entity",
 					"pivot": [5.81267, 9.125, -2.22523],

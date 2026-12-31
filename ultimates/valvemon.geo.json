@@ -81,7 +81,7 @@
 					]
 				},
 				{
-					"name": "arm1",
+					"name": "arm2",
 					"parent": "body",
 					"pivot": [-11.4559, 52.89752, 0.33832],
 					"cubes": [
@@ -94,7 +94,7 @@
 					]
 				},
 				{
-					"name": "arm2",
+					"name": "arm",
 					"parent": "body",
 					"pivot": [11.69809, 52.81758, 0.4123],
 					"cubes": [
@@ -107,9 +107,24 @@
 				},
 				{
 					"name": "item_hand",
-					"parent": "arm2",
+					"parent": "arm",
 					"pivot": [26.9, 56.3, -30.5],
 					"rotation": [-6.3, -27.4, -19.6]
+				},
+				{
+					"name": "seat",
+					"parent": "head",
+					"pivot": [0, 71.75, 0]
+				},
+				{
+					"name": "seat2",
+					"parent": "arm",
+					"pivot": [24, 62.8, -9]
+				},
+				{
+					"name": "seat3",
+					"parent": "arm2",
+					"pivot": [-24, 62.8, -9]
 				},
 				{
 					"name": "head",

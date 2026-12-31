@@ -1,56 +1,6 @@
 {
 	"format_version": "1.8.0",
 	"animations": {
-		"pose": {
-			"loop": true,
-			"bones": {
-				"yanmamon": {
-					"position": [0, 12, 0]
-				},
-				"right_leg": {
-					"rotation": [0, 0, -25]
-				},
-				"right_arm": {
-					"rotation": [0, 25, 0]
-				},
-				"tail": {
-					"rotation": [-20, 0, 0]
-				},
-				"tail2": {
-					"rotation": [-25, 0, 0]
-				},
-				"right_foot": {
-					"rotation": [0, 0, -22.5]
-				},
-				"right_leg2": {
-					"rotation": [0, 0, -20]
-				},
-				"right_foot2": {
-					"rotation": [0, 0, -22.5]
-				},
-				"left_leg": {
-					"rotation": [0, 0, 25]
-				},
-				"left_foot": {
-					"rotation": [0, 0, 22.5]
-				},
-				"left_leg2": {
-					"rotation": [0, 0, 20]
-				},
-				"left_foot2": {
-					"rotation": [0, 0, 22.5]
-				},
-				"right_claw": {
-					"rotation": [0, 25, 0]
-				},
-				"left_arm": {
-					"rotation": [0, -25, 0]
-				},
-				"left_claw": {
-					"rotation": [0, -25, 0]
-				}
-			}
-		},
 		"idle": {
 			"loop": true,
 			"animation_length": 2,

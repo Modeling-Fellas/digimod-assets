@@ -21,33 +21,6 @@
 				}
 			}
 		},
-		"fly": {
-			"loop": true,
-			"animation_length": 2,
-			"bones": {
-				"body": {
-					"rotation": [0, 0, "1.5*(math.cos(q.anim_time*90*2-50))*2"]
-				},
-				"right_arm": {
-					"rotation": [0, 0, "-60-5.5*(math.cos(q.anim_time*90*2))*2"]
-				},
-				"right_leg": {
-					"rotation": [30, 0, 0]
-				},
-				"left_leg": {
-					"rotation": [30, 0, 0]
-				},
-				"left_arm": {
-					"rotation": [0, 0, "60+5.5*(math.cos(q.anim_time*90*2))*2"]
-				},
-				"sleep": {
-					"position": [0, 0, 1]
-				},
-				"biggermamemon": {
-					"position": [0, "1+0.5*(math.sin(q.anim_time*90*2-50))*2", 0]
-				}
-			}
-		},
 		"walk": {
 			"loop": true,
 			"animation_length": 2,
@@ -177,6 +150,33 @@
 				}
 			}
 		},
+		"fly": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"body": {
+					"rotation": [0, 0, "1.5*(math.cos(query.anim_time*90*2-50))*2"]
+				},
+				"right_arm": {
+					"rotation": [0, 0, "-60-5.5*(math.cos(query.anim_time*90*2))*2"]
+				},
+				"right_leg": {
+					"rotation": [30, 0, 0]
+				},
+				"left_leg": {
+					"rotation": [30, 0, 0]
+				},
+				"left_arm": {
+					"rotation": [0, 0, "60+5.5*(math.cos(query.anim_time*90*2))*2"]
+				},
+				"sleep": {
+					"position": [0, 0, 1]
+				},
+				"biggermamemon": {
+					"position": [0, "1+0.5*(math.sin(query.anim_time*90*2-50))*2", 0]
+				}
+			}
+		},
 		"sit": {
 			"loop": true,
 			"animation_length": 4,
@@ -186,10 +186,10 @@
 					"position": [0, -1, 0]
 				},
 				"body": {
-					"rotation": [0, 0, "1.5*(math.cos(q.anim_time*90*1-50))*2"]
+					"rotation": [0, 0, "1.5*(math.cos(query.anim_time*90*1-50))*2"]
 				},
 				"right_arm": {
-					"rotation": [0, 0, "4.5*(math.cos(q.anim_time*90*1-100))*2"]
+					"rotation": [0, 0, "4.5*(math.cos(query.anim_time*90*1-100))*2"]
 				},
 				"right_leg": {
 					"rotation": [-71.86869, -0.66045, 2.49246],
@@ -200,7 +200,7 @@
 					"position": [0, 0, -11]
 				},
 				"left_arm": {
-					"rotation": [0, 0, "-4.5*(math.cos(q.anim_time*90*1+100))*2"]
+					"rotation": [0, 0, "-4.5*(math.cos(query.anim_time*90*1+100))*2"]
 				},
 				"sleep": {
 					"position": [0, 0, 1]
@@ -341,8 +341,14 @@
 				"sleep": {
 					"position": {
 						"0.0": [0, 0, 1],
-						"0.2083": {"pre": [0, 0, 1], "post": [0, 0, 0]},
-						"0.9167": {"pre": [0, 0, 0], "post": [0, 0, 1]}
+						"0.2083": {
+							"pre": [0, 0, 1],
+							"post": [0, 0, 0]
+						},
+						"0.9167": {
+							"pre": [0, 0, 0],
+							"post": [0, 0, 1]
+						}
 					}
 				},
 				"biggermamemon": {

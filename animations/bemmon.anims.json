@@ -144,7 +144,7 @@
 				}
 			}
 		},
-		"float": {
+		"fly": {
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
@@ -986,40 +986,6 @@
 							"lerp_mode": "catmullrom"
 						}
 					}
-				}
-			}
-		},
-		"pose": {
-			"loop": true,
-			"bones": {
-				"entity": {
-					"position": [-7, 6, 3]
-				},
-				"head": {
-					"rotation": [-17.5, 0, 0]
-				},
-				"left_arm": {
-					"rotation": [-94.57204, -7.19578, 29.09892],
-					"scale": [1, 1.2, 1]
-				},
-				"left_foot": {
-					"rotation": [-12.5, 0, 0]
-				},
-				"right_leg": {
-					"rotation": [-2.5, 0, 0],
-					"position": [0, 1, -2]
-				},
-				"left_hand": {
-					"rotation": [32.5, 0, 0],
-					"position": [0, -0.5, -1.25]
-				},
-				"right_arm": {
-					"rotation": [-86.73588, -12.74644, -27.53545],
-					"scale": [1, 1.2, 1]
-				},
-				"right_hand": {
-					"rotation": [32.5, 0, 0],
-					"position": [0, -0.5, -1.25]
 				}
 			}
 		}

@@ -599,36 +599,6 @@
 					}
 				}
 			}
-		},
-		"sing": {
-			"loop": true,
-			"animation_length": 1,
-			"bones": {
-				"body": {
-					"rotation": ["-3*(math.sin(query.anim_time*90*4+50))*2 ", "-3*(math.sin(query.anim_time*90*4))*2 ", 0]
-				},
-				"tail": {
-					"rotation": ["-3*(math.sin(query.anim_time*90*4+50))*2 ", "-3*(math.sin(query.anim_time*90*4-50))*2 ", 0]
-				},
-				"neck": {
-					"rotation": ["-3*(math.sin(query.anim_time*90*4+150))*2 ", "-3*(math.sin(query.anim_time*90*4-50))*2 ", 0]
-				},
-				"jaw": {
-					"rotation": ["40+6*(math.sin(query.anim_time*90*8))*2 ", 0, 0]
-				},
-				"right_arm": {
-					"rotation": ["-55-3*(math.sin(query.anim_time*90*4+50))*2 ", 0, 0]
-				},
-				"right_forearm": {
-					"rotation": [0, 0, "-37.5+3*(math.sin(query.anim_time*90*4))*2 "]
-				},
-				"right_fist": {
-					"rotation": [28.259, "-37.2508-3*(math.sin(query.anim_time*90*4+50))*2 ", -43.9091]
-				},
-				"left_arm": {
-					"rotation": ["-135-6*(math.sin(query.anim_time*90*4+50))*2 ", -32.5, 0]
-				}
-			}
 		}
 	}
 }

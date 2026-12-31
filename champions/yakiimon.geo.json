@@ -7,7 +7,7 @@
 				"texture_width": 67,
 				"texture_height": 52,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 3.5,
+				"visible_bounds_height": 3,
 				"visible_bounds_offset": [0, 1.25, 0]
 			},
 			"bones": [
@@ -16,7 +16,7 @@
 					"pivot": [0, 0, 0]
 				},
 				{
-					"name": "leg",
+					"name": "leg2",
 					"parent": "entity",
 					"pivot": [-2.38986, 12.5, 0.47287],
 					"rotation": [0, 10, 0],
@@ -27,7 +27,7 @@
 					]
 				},
 				{
-					"name": "leg2",
+					"name": "leg",
 					"parent": "entity",
 					"pivot": [2.38986, 12.5, 0.47287],
 					"rotation": [0, -10, 0],
@@ -51,7 +51,7 @@
 					]
 				},
 				{
-					"name": "arm",
+					"name": "arm2",
 					"parent": "body",
 					"pivot": [-4.43785, 21.86631, 1],
 					"cubes": [
@@ -59,16 +59,16 @@
 					]
 				},
 				{
-					"name": "forearm",
-					"parent": "arm",
+					"name": "forearm2",
+					"parent": "arm2",
 					"pivot": [-7.41906, 18.02538, 1],
 					"cubes": [
 						{"origin": [-12.98331, 16.77726, 0.34439], "size": [6, 2, 2], "pivot": [-7.41906, 18.02538, 1], "rotation": [0, -52.5, -60.2484], "uv": [46, 13]}
 					]
 				},
 				{
-					"name": "fist",
-					"parent": "forearm",
+					"name": "fist2",
+					"parent": "forearm2",
 					"pivot": [-8.71805, 15.25276, -2.41142],
 					"cubes": [
 						{"origin": [-14.71805, 12.75276, -4.91142], "size": [8, 5, 5], "pivot": [-8.71805, 15.25276, -2.41142], "rotation": [0, -52.5, -60.2484], "uv": [41, 21]},
@@ -76,7 +76,7 @@
 					]
 				},
 				{
-					"name": "arm2",
+					"name": "arm",
 					"parent": "body",
 					"pivot": [4.43785, 21.86631, 1],
 					"cubes": [
@@ -84,21 +84,27 @@
 					]
 				},
 				{
-					"name": "forearm2",
-					"parent": "arm2",
+					"name": "forearm",
+					"parent": "arm",
 					"pivot": [7.41906, 18.02538, 1],
 					"cubes": [
 						{"origin": [6.98331, 16.77726, 0.34439], "size": [6, 2, 2], "pivot": [7.41906, 18.02538, 1], "rotation": [0, 52.5, 60.2484], "uv": [46, 13], "mirror": true}
 					]
 				},
 				{
-					"name": "fist2",
-					"parent": "forearm2",
+					"name": "fist",
+					"parent": "forearm",
 					"pivot": [8.71805, 15.25276, -2.41142],
 					"cubes": [
 						{"origin": [6.71805, 12.75276, -4.91142], "size": [8, 5, 5], "pivot": [8.71805, 15.25276, -2.41142], "rotation": [0, 52.5, 60.2484], "uv": [41, 21], "mirror": true},
 						{"origin": [9.71805, 11.75276, -5.91142], "size": [2, 4, 4], "pivot": [8.71805, 15.25276, -2.41142], "rotation": [0, 52.5, 60.2484], "uv": [36, 42], "mirror": true}
 					]
+				},
+				{
+					"name": "item_hand",
+					"parent": "fist2",
+					"pivot": [-9.32, 14.7, -9.29],
+					"rotation": [-6.3, -27.4, -19.6]
 				}
 			]
 		}

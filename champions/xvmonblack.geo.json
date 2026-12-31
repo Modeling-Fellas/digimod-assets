@@ -7,8 +7,8 @@
 				"texture_width": 80,
 				"texture_height": 96,
 				"visible_bounds_width": 5,
-				"visible_bounds_height": 4.5,
-				"visible_bounds_offset": [0, 1.75, 0]
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.5, 0]
 			},
 			"bones": [
 				{
@@ -89,6 +89,11 @@
 				{
 					"name": "head",
 					"parent": "neck",
+					"pivot": [-0.5, 31.86695, 2.4529]
+				},
+				{
+					"name": "face",
+					"parent": "head",
 					"pivot": [-0.5, 31.86695, 2.4529],
 					"rotation": [-5, 0, 0],
 					"cubes": [
@@ -105,11 +110,11 @@
 				},
 				{
 					"name": "jaw",
-					"parent": "head",
+					"parent": "face",
 					"pivot": [-0.5, 33.60589, 1.47001]
 				},
 				{
-					"name": "wing2",
+					"name": "wing",
 					"parent": "body",
 					"pivot": [4, 24.86695, 6.4529],
 					"rotation": [0, -32.5, 0],
@@ -129,7 +134,7 @@
 					]
 				},
 				{
-					"name": "wing",
+					"name": "wing2",
 					"parent": "body",
 					"pivot": [-4, 24.86695, 6.4529],
 					"rotation": [0, 32.5, 0],
@@ -276,6 +281,12 @@
 							}
 						}
 					]
+				},
+				{
+					"name": "item_hand",
+					"parent": "forearm4",
+					"pivot": [-22.81, 28.39, 1.22],
+					"rotation": [-7.6, 2, 18.9]
 				}
 			]
 		}

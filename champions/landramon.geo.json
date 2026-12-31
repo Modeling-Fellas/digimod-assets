@@ -55,6 +55,11 @@
 					"rotation": [-6.3, -27.4, -19.6]
 				},
 				{
+					"name": "seat",
+					"parent": "body",
+					"pivot": [0, 29.74, 0]
+				},
+				{
 					"name": "arm2",
 					"parent": "body",
 					"pivot": [5.82091, 8.025, 0.50467],

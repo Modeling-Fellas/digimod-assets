@@ -15,6 +15,12 @@
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
+				"seat2": {
+					"position": [-8, -8, 0]
+				},
+				"seat3": {
+					"position": [8, -8, 0]
+				},
 				"bridges": {
 					"scale": 0
 				},
@@ -60,16 +66,6 @@
 				"sephirothmon": {
 					"rotation": [0, 0, 0],
 					"position": [0, 2, 0]
-				}
-			}
-		},
-		"fly": {
-			"loop": true,
-			"animation_length": 4,
-			"bones": {
-				"sephirothmon": {
-					"rotation": [0, 0, 0],
-					"position": [0, "6-2*(math.sin(query.anim_time*90*1))*2", 0]
 				}
 			}
 		},
@@ -428,6 +424,64 @@
 				},
 				"sephirothmon": {
 					"position": [0, 6, 0]
+				}
+			}
+		},
+		"fly": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"seat2": {
+					"position": [-8, -8, 0]
+				},
+				"seat3": {
+					"position": [8, -8, 0]
+				},
+				"bridges": {
+					"scale": 0
+				},
+				"malkhut": {
+					"rotation": [90, 0, 0],
+					"position": ["-0+2*(math.sin(query.anim_time*90*4-225))*2", "7-2*(math.sin(query.anim_time*90*2-225))*2", 66]
+				},
+				"yesod": {
+					"rotation": [0, -90, 0],
+					"position": ["-0+2*(math.sin(query.anim_time*90*4-125))*2", "-7-2*(math.sin(query.anim_time*90*2-125))*2", 22]
+				},
+				"tiferet": {
+					"rotation": [-90, 0, 0],
+					"position": ["2*(math.sin(query.anim_time*90*4-25))*2", "-21-2*(math.sin(query.anim_time*90*2-25))*2", -22]
+				},
+				"netzah": {
+					"rotation": [90, 0, -90],
+					"position": ["-14+2*(math.sin(query.anim_time*90*4-150))*2", "-10-2*(math.sin(query.anim_time*90*2-150))*2", 33]
+				},
+				"hod": {
+					"rotation": [0, 90, 0],
+					"position": ["14+2*(math.sin(query.anim_time*90*4-50))*2", "-10-2*(math.sin(query.anim_time*90*2-50))*2", -11]
+				},
+				"hesed": {
+					"rotation": [-90, 0, 90],
+					"position": ["-14+2*(math.sin(query.anim_time*90*4-175))*2", "-24-2*(math.sin(query.anim_time*90*2-175))*2", 44]
+				},
+				"gevurah": {
+					"rotation": [90, 0, 90],
+					"position": ["14+2*(math.sin(query.anim_time*90*4-75))*2", "-24-2*(math.sin(query.anim_time*90*2-75))*2", 0]
+				},
+				"hokhmah": {
+					"rotation": [-90, 0, 90],
+					"position": ["-14+2*(math.sin(query.anim_time*90*4-200))*2", "-38-2*(math.sin(query.anim_time*90*2-200))*2", 55]
+				},
+				"binah": {
+					"rotation": [-90, 0, -90],
+					"position": ["14+2*(math.sin(query.anim_time*90*4-100))*2", "-38-2*(math.sin(query.anim_time*90*2-100))*2", 11]
+				},
+				"keter": {
+					"position": ["2*(math.sin(query.anim_time*90*4))*2", "-49-2*(math.sin(query.anim_time*90*2))*2", -33]
+				},
+				"sephirothmon": {
+					"rotation": [0, 0, 0],
+					"position": [0, 2, 0]
 				}
 			}
 		}

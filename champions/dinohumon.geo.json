@@ -7,8 +7,8 @@
 				"texture_width": 96,
 				"texture_height": 96,
 				"visible_bounds_width": 4,
-				"visible_bounds_height": 4.5,
-				"visible_bounds_offset": [0, 1.75, 0]
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.5, 0]
 			},
 			"bones": [
 				{
@@ -51,7 +51,7 @@
 					]
 				},
 				{
-					"name": "arm",
+					"name": "arm2",
 					"parent": "torso",
 					"pivot": [-7.5, 28, 0],
 					"rotation": [0, 0, 15],
@@ -60,8 +60,8 @@
 					]
 				},
 				{
-					"name": "forearm",
-					"parent": "arm",
+					"name": "forearm2",
+					"parent": "arm2",
 					"pivot": [-8.5, 22, 0],
 					"rotation": [-30, 0, 0],
 					"cubes": [
@@ -71,7 +71,7 @@
 					]
 				},
 				{
-					"name": "arm2",
+					"name": "arm",
 					"parent": "torso",
 					"pivot": [7.5, 28, 0],
 					"rotation": [0, 0, -15],
@@ -80,8 +80,8 @@
 					]
 				},
 				{
-					"name": "forearm2",
-					"parent": "arm2",
+					"name": "forearm",
+					"parent": "arm",
 					"pivot": [8.5, 22, 0],
 					"rotation": [-30, 0, 0],
 					"cubes": [
@@ -120,7 +120,7 @@
 					]
 				},
 				{
-					"name": "leg",
+					"name": "leg2",
 					"parent": "entity",
 					"pivot": [-3, 15, 0],
 					"rotation": [0, 0, 7.5],
@@ -130,8 +130,8 @@
 					]
 				},
 				{
-					"name": "leg2",
-					"parent": "leg",
+					"name": "shin2",
+					"parent": "leg2",
 					"pivot": [-3, 9, 0],
 					"rotation": [0, 0, -7.5],
 					"cubes": [
@@ -140,7 +140,7 @@
 					]
 				},
 				{
-					"name": "leg3",
+					"name": "leg",
 					"parent": "entity",
 					"pivot": [3, 15, 0],
 					"rotation": [0, 0, -7.5],
@@ -150,14 +150,20 @@
 					]
 				},
 				{
-					"name": "leg4",
-					"parent": "leg3",
+					"name": "shin",
+					"parent": "leg",
 					"pivot": [3, 9, 0],
 					"rotation": [0, 0, 7.5],
 					"cubes": [
 						{"origin": [0.5, 3, -3], "size": [5, 6, 6], "uv": [70, 69], "mirror": true},
 						{"origin": [0, 0, -6], "size": [6, 3, 9], "uv": [0, 0], "mirror": true}
 					]
+				},
+				{
+					"name": "item_hand",
+					"parent": "forearm2",
+					"pivot": [-7.63, 8.86, -5.17],
+					"rotation": [18.3, -8.4, -42.4]
 				}
 			]
 		}

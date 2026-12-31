@@ -483,53 +483,6 @@
 					}
 				}
 			}
-		},
-		"pose": {
-			"loop": true,
-			"bones": {
-				"chest": {
-					"rotation": [-5, 0, 0]
-				},
-				"left_arm": {
-					"rotation": [-79.5661, -26.9462, 18.896]
-				},
-				"left_forearm": {
-					"rotation": [27.5, 0, 0]
-				},
-				"left_strivercannon": {
-					"rotation": [0, 0, 10]
-				},
-				"head": {
-					"rotation": [-27.5, 0, 0]
-				},
-				"lowerjaw": {
-					"rotation": [25, 0, 0]
-				},
-				"right_arm": {
-					"rotation": [-79.5661, 26.9462, -18.896]
-				},
-				"right_forearm": {
-					"rotation": [27.5, 0, 0]
-				},
-				"sleep": {
-					"scale": 0
-				},
-				"left_gun": {
-					"position": [0, -2, 0]
-				},
-				"right_strivercannon": {
-					"rotation": [0, 0, -10]
-				},
-				"right_gun": {
-					"scale": [1, 1.2, 1]
-				},
-				"right_bone": {
-					"rotation": [36.0051, 18.7475, -23.8586]
-				},
-				"left_bone": {
-					"rotation": [36.0051, -18.7475, 23.8586]
-				}
-			}
 		}
 	}
 }

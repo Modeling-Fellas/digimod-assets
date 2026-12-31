@@ -1,7 +1,7 @@
 {
 	"format_version": "1.8.0",
 	"animations": {
-		"walk": {
+		"swim": {
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
@@ -156,7 +156,7 @@
 				}
 			}
 		},
-		"special": {
+		"shoot": {
 			"loop": true,
 			"animation_length": 0.5,
 			"bones": {
@@ -214,41 +214,6 @@
 				}
 			}
 		},
-		"flop": {
-			"loop": true,
-			"animation_length": 1,
-			"bones": {
-				"body": {
-					"rotation": [0, "Math.cos((query.anim_time - 0.2) * 720) * 5", "90 - Math.sin((query.anim_time - 0.2) * 720) * 3"],
-					"position": [
-						"Math.sin((query.anim_time - 0.1) * 720) * 2.5",
-						"-5-Math.cos((query.anim_time - 0.1) * 720) * -0.5",
-						"Math.cos((query.anim_time - 0.1) * 720) * -0.5"
-					]
-				},
-				"tail": {
-					"rotation": [0, "Math.cos((query.anim_time - 0.4) * 720) * 5", 0]
-				},
-				"arm": {
-					"rotation": ["-8.1952+Math.cos((query.anim_time - 0.2) * 720) * 6", -22.2039, "-77.0448+Math.sin((query.anim_time - 0.2) * 720) * 12"]
-				},
-				"jaw-20": {
-					"rotation": ["2.5+math.cos((query.anim_time -0.3) *360) *3", 0, 0]
-				},
-				"leg": {
-					"rotation": ["-50.3065+Math.cos((query.anim_time - 0.5) * 360) * 6", -52.73965, "-109.1193+Math.sin((query.anim_time - 0.5) * 360) * 12"]
-				},
-				"arm2": {
-					"rotation": ["-6.5487+Math.cos((query.anim_time - 0.2) * 720) * 6", 22.4769, "72.2983+Math.sin((query.anim_time - 0.2) * 720) * 12"]
-				},
-				"leg2": {
-					"rotation": ["2.5+math.cos((query.anim_time -0.3) *360) *3", 21.10224, "61.4181+Math.sin((query.anim_time - 0.5) * 360) * 6"]
-				},
-				"sleep": {
-					"scale": 0
-				}
-			}
-		},
 		"sleep": {
 			"loop": true,
 			"animation_length": 2,
@@ -281,7 +246,7 @@
 				}
 			}
 		},
-		"walkland": {
+		"walk": {
 			"loop": true,
 			"animation_length": 2,
 			"bones": {

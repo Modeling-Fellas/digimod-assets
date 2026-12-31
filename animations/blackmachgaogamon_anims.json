@@ -76,14 +76,14 @@
 				},
 				"leg": {
 					"rotation": ["math.sin(180+query.anim_time*360)*30", 0, 0],
-					"position": [-2, "math.max(math.sin(90+query.anim_time*360)*2.5)", 0]
+					"position": [-2, "math.max(math.sin(90+query.anim_time*360)*2.5, 0)", 0]
 				},
 				"tassle": {
 					"rotation": ["30-math.sin(90+query.anim_time*180)*5", 0, 0]
 				},
 				"leg2": {
 					"rotation": ["-math.sin(180+query.anim_time*360)*30", 0, 0],
-					"position": [2, "math.max(math.sin(270+query.anim_time*360)*2.5)", 0]
+					"position": [2, "math.max(math.sin(270+query.anim_time*360)*2.5, 0)", 0]
 				},
 				"arm2": {
 					"rotation": ["math.sin(240+query.anim_time*360)*15", 0, 0]
@@ -332,7 +332,7 @@
 				}
 			}
 		},
-		"special": {
+		"shoot": {
 			"loop": "hold_on_last_frame",
 			"animation_length": 1,
 			"bones": {

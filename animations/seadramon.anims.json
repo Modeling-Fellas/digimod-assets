@@ -5,7 +5,7 @@
 			"loop": true,
 			"animation_length": 4,
 			"bones": {
-				"seadra2mon": {
+				"entity": {
 					"rotation": [-15, 0, 0],
 					"position": {
 						"0.0": {
@@ -25,9 +25,6 @@
 							"lerp_mode": "catmullrom"
 						}
 					}
-				},
-				"head": {
-					"rotation": [72.5, 0, 0]
 				},
 				"jaw": {
 					"rotation": ["22.5-12*(math.sin(query.anim_time*90*1))*1", 0, 0]
@@ -71,6 +68,9 @@
 				"neck": {
 					"rotation": ["-20+12*(math.sin(query.anim_time*90*1-50))*1", 0, 0]
 				},
+				"skull": {
+					"rotation": [72.5, 0, 0]
+				},
 				"sleep": {
 					"scale": 0.9
 				},
@@ -96,12 +96,9 @@
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
-				"seadra2mon": {
+				"entity": {
 					"rotation": [-15, 0, 0],
 					"position": ["-3*(math.sin(query.anim_time*90*2))*1", 0.5, 10]
-				},
-				"head": {
-					"rotation": [72.5, "12*(math.sin(query.anim_time*90*2+150))*1", 0]
 				},
 				"body": {
 					"rotation": [-50, "12*(math.sin(query.anim_time*90*2))*1", 0]
@@ -138,6 +135,9 @@
 				"neck": {
 					"rotation": [-20, "12*(math.sin(query.anim_time*90*2+50))*1", 0]
 				},
+				"skull": {
+					"rotation": [72.5, "12*(math.sin(query.anim_time*90*2+150))*1", 0]
+				},
 				"sleep": {
 					"scale": 0.9
 				},
@@ -159,11 +159,8 @@
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
-				"seadra2mon": {
+				"entity": {
 					"position": ["-3*(math.sin(query.anim_time*90*2+50))*1", -6, 0]
-				},
-				"head": {
-					"rotation": [0, "-16*(math.sin(query.anim_time*90*2+50))*1", 0]
 				},
 				"jaw": {
 					"rotation": [0, 0, 0]
@@ -192,6 +189,9 @@
 				"neck": {
 					"rotation": [0, "-16*(math.sin(query.anim_time*90*2))*1", 0]
 				},
+				"skull": {
+					"rotation": [0, "-16*(math.sin(query.anim_time*90*2+50))*1", 0]
+				},
 				"sleep": {
 					"scale": [0.9, 1, 1]
 				}
@@ -201,18 +201,15 @@
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
-				"seadra2mon": {
+				"entity": {
 					"rotation": [-15, 0, 0],
 					"position": [0, -8, 10]
-				},
-				"head": {
-					"rotation": ["72.5+2*(math.sin(query.anim_time*90*2))*1", 0, 0]
 				},
 				"jaw": {
 					"rotation": [2.5, 0, 0]
 				},
 				"body": {
-					"rotation": ["-27.5-2*(math.sin(query.anim_time*90*2-))*1", 0, 0]
+					"rotation": ["-27.5-2*(math.sin(query.anim_time*90*2))*1", 0, 0]
 				},
 				"bone1": {
 					"rotation": [45, 0, 0],
@@ -246,6 +243,9 @@
 				"neck": {
 					"rotation": ["-20+2*(math.sin(query.anim_time*90*2-50))*1", 0, 0]
 				},
+				"skull": {
+					"rotation": ["72.5+2*(math.sin(query.anim_time*90*2))*1", 0, 0]
+				},
 				"sleep": {
 					"scale": 0.9
 				},
@@ -263,82 +263,13 @@
 				}
 			}
 		},
-		"pose": {
-			"loop": true,
-			"animation_length": 1,
-			"bones": {
-				"seadra2mon": {
-					"rotation": [-15, 0, 0],
-					"position": [0, 0.5, 10]
-				},
-				"head": {
-					"rotation": [72.5, 0, 0]
-				},
-				"jaw": {
-					"rotation": [22.5, 0, 0]
-				},
-				"body": {
-					"rotation": [-50, 0, 0]
-				},
-				"bone1": {
-					"rotation": [45, 0, 0],
-					"position": [0, -0.75677, -1.91763]
-				},
-				"front_left_flipper": {
-					"rotation": [0, 0, 12]
-				},
-				"bone2": {
-					"rotation": [30, 0, 0],
-					"position": [0, -0.24449, -0.50272]
-				},
-				"middle_left_flipper": {
-					"rotation": [0, 0, 12]
-				},
-				"bone3": {
-					"rotation": [20, 0, 0]
-				},
-				"back_left_flipper": {
-					"rotation": [0, 0, 12]
-				},
-				"bone4": {
-					"rotation": [40, 0, 0]
-				},
-				"bone5": {
-					"rotation": [-32.5, 0, 0]
-				},
-				"bone6": {
-					"rotation": [-12.5, 0, 0]
-				},
-				"neck": {
-					"rotation": [-20, 0, 0]
-				},
-				"sleep": {
-					"scale": 0.9
-				},
-				"seadramon": {
-					"rotation": [-32.5, 0, 0]
-				},
-				"back_right_flipper": {
-					"rotation": [0, 0, -12]
-				},
-				"front_right_flipper": {
-					"rotation": [0, 0, -12]
-				},
-				"middle_right_flipper": {
-					"rotation": [0, 0, -12]
-				}
-			}
-		},
 		"sleep": {
 			"loop": true,
 			"animation_length": 0.5,
 			"bones": {
-				"seadra2mon": {
+				"entity": {
 					"rotation": [0, 0, 0],
 					"position": [20, -5, 20]
-				},
-				"head": {
-					"rotation": [0, 20, 0]
 				},
 				"jaw": {
 					"rotation": [0, 0, 0]
@@ -371,6 +302,9 @@
 				"neck": {
 					"rotation": [0, 27.5, 0]
 				},
+				"skull": {
+					"rotation": [0, 20, 0]
+				},
 				"sleep": {
 					"scale": 1
 				},
@@ -392,7 +326,7 @@
 			"loop": true,
 			"animation_length": 1,
 			"bones": {
-				"seadra2mon": {
+				"entity": {
 					"rotation": {
 						"0.0": {
 							"post": [-15, 0, 0],
@@ -418,18 +352,6 @@
 						},
 						"1.0": {
 							"post": [0, 0.5, 10],
-							"lerp_mode": "catmullrom"
-						}
-					}
-				},
-				"head": {
-					"rotation": {
-						"0.0": {
-							"post": [72.5, 0, 0],
-							"lerp_mode": "catmullrom"
-						},
-						"1.0": {
-							"post": [72.5, 0, 0],
 							"lerp_mode": "catmullrom"
 						}
 					}
@@ -650,6 +572,18 @@
 						}
 					}
 				},
+				"skull": {
+					"rotation": {
+						"0.0": {
+							"post": [72.5, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"1.0": {
+							"post": [72.5, 0, 0],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				},
 				"sleep": {
 					"scale": {
 						"0.0": {
@@ -732,7 +666,7 @@
 			"loop": true,
 			"animation_length": 1.5417,
 			"bones": {
-				"seadra2mon": {
+				"entity": {
 					"rotation": {
 						"0.0": {
 							"post": [-15, 0, 0],
@@ -758,30 +692,6 @@
 						},
 						"1.5417": {
 							"post": [0, 0.5, 10],
-							"lerp_mode": "catmullrom"
-						}
-					}
-				},
-				"head": {
-					"rotation": {
-						"0.0": {
-							"post": [72.5, 0, 0],
-							"lerp_mode": "catmullrom"
-						},
-						"0.1667": {
-							"post": [92.5, 0, 0],
-							"lerp_mode": "catmullrom"
-						},
-						"0.75": {
-							"post": [75, 0, 0],
-							"lerp_mode": "catmullrom"
-						},
-						"1.0833": {
-							"post": [26.73, 0, 0],
-							"lerp_mode": "catmullrom"
-						},
-						"1.5417": {
-							"post": [72.5, 0, 0],
 							"lerp_mode": "catmullrom"
 						}
 					}
@@ -1030,6 +940,30 @@
 						},
 						"1.5417": {
 							"post": [-20, 0, 0],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				},
+				"skull": {
+					"rotation": {
+						"0.0": {
+							"post": [72.5, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"0.1667": {
+							"post": [92.5, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"0.75": {
+							"post": [75, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"1.0833": {
+							"post": [26.73, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"1.5417": {
+							"post": [72.5, 0, 0],
 							"lerp_mode": "catmullrom"
 						}
 					}

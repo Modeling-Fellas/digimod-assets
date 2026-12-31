@@ -6,25 +6,39 @@
 			"animation_length": 2,
 			"bones": {
 				"body": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*2))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*2))*2", 0, 0]
+					}
 				},
 				"neck": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*2-100))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*2-100))*2", 0, 0]
+					}
 				},
 				"head": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*2-50))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*2-50))*2", 0, 0]
+					}
 				},
 				"tail": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*2-105))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*2-105))*2", 0, 0]
+					}
 				},
 				"leftwing": {
-					"rotation": [0, 0, "4.5*(math.sin(q.anim_time*90*2-35))*2"]
+					"rotation": {
+						"0.0": [0, 0, "4.5*(math.sin(query.anim_time*90*2-35))*2"]
+					}
 				},
 				"rightwing": {
-					"rotation": [0, 0, "-4.5*(math.sin(q.anim_time*90*2-35))*2"]
+					"rotation": {
+						"0.0": [0, 0, "-4.5*(math.sin(query.anim_time*90*2-35))*2"]
+					}
 				},
 				"sleep": {
-					"scale": [0.9, 1, 1]
+					"scale": {
+						"0.0": [0.9, 1, 1]
+					}
 				}
 			}
 		},
@@ -33,23 +47,31 @@
 			"animation_length": 1,
 			"bones": {
 				"body": {
-					"rotation": ["-1.5*(math.sin(q.anim_time*90*8-50))*2", 0, 0]
+					"rotation": {
+						"0.0": ["-1.5*(math.sin(query.anim_time*90*8-50))*2", 0, 0]
+					}
 				},
 				"neck": {
 					"rotation": {
 						"0.0": [0, 0, 0],
-						"0.5": ["1.5*(math.sin(q.anim_time*90*4-100))*2", 0, 0],
+						"0.5": ["1.5*(math.sin(query.anim_time*90*4-100))*2", 0, 0],
 						"1.0": [0, 0, 0]
 					}
 				},
 				"head": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*8-150))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*8-150))*2", 0, 0]
+					}
 				},
 				"jaw": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*8-105))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*8-105))*2", 0, 0]
+					}
 				},
 				"tail": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*4-105))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*4-105))*2", 0, 0]
+					}
 				},
 				"leftleg": {
 					"rotation": {
@@ -78,7 +100,9 @@
 					}
 				},
 				"leftwing": {
-					"rotation": [0, 0, "7.5*(math.sin(q.anim_time*90*4-35))*2"]
+					"rotation": {
+						"0.0": [0, 0, "7.5*(math.sin(query.anim_time*90*4-35))*2"]
+					}
 				},
 				"leftthigh": {
 					"rotation": {
@@ -125,10 +149,14 @@
 					}
 				},
 				"rightwing": {
-					"rotation": [0, 0, "-7.5*(math.sin(q.anim_time*90*4-35))*2"]
+					"rotation": {
+						"0.0": [0, 0, "-7.5*(math.sin(query.anim_time*90*4-35))*2"]
+					}
 				},
 				"sleep": {
-					"scale": [0.9, 1, 1]
+					"scale": {
+						"0.0": [0.9, 1, 1]
+					}
 				}
 			}
 		},
@@ -137,51 +165,85 @@
 			"animation_length": 4,
 			"bones": {
 				"jazamon": {
-					"position": [0, -2.4, 0]
+					"position": {
+						"0.0": [0, -2.4, 0]
+					}
 				},
 				"body": {
-					"rotation": ["-1.5*(math.sin(q.anim_time*90*1-35))*2", 0, 0]
+					"rotation": {
+						"0.0": ["-1.5*(math.sin(query.anim_time*90*1-35))*2", 0, 0]
+					}
 				},
 				"neck": {
-					"rotation": [25, 0, 0]
+					"rotation": {
+						"0.0": [25, 0, 0]
+					}
 				},
 				"head": {
-					"rotation": [-25, 0, 0]
+					"rotation": {
+						"0.0": [-25, 0, 0]
+					}
 				},
 				"jaw": {
-					"rotation": ["1.5*(math.sin(q.anim_time*90*1))*2", 0, 0]
+					"rotation": {
+						"0.0": ["1.5*(math.sin(query.anim_time*90*1))*2", 0, 0]
+					}
 				},
 				"tail": {
-					"rotation": ["-22.5+1.5*(math.sin(q.anim_time*90*1-35))*2", 0, 0]
+					"rotation": {
+						"0.0": ["-22.5+1.5*(math.sin(query.anim_time*90*1-35))*2", 0, 0]
+					}
 				},
 				"leftleg": {
-					"rotation": [-45, 0, 0]
+					"rotation": {
+						"0.0": [-45, 0, 0]
+					}
 				},
 				"leftfoot": {
-					"rotation": [2.5, 0, 0]
+					"rotation": {
+						"0.0": [2.5, 0, 0]
+					}
 				},
 				"leftwing": {
-					"rotation": [0, 0, "32.5-3.5*(math.sin(q.anim_time*90*1))*2"]
+					"rotation": {
+						"0.0": [0, 0, "32.5-3.5*(math.sin(query.anim_time*90*1))*2"]
+					}
 				},
 				"leftthigh": {
-					"rotation": [42.5, 0, 0],
-					"position": [0, 0.77717, 0.14495]
+					"rotation": {
+						"0.0": [42.5, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0.77717, 0.14495]
+					}
 				},
 				"rightleg": {
-					"rotation": [-45, 0, 0]
+					"rotation": {
+						"0.0": [-45, 0, 0]
+					}
 				},
 				"rightthigh": {
-					"rotation": [42.5, 0, 0],
-					"position": [0, 0.77717, 0.14495]
+					"rotation": {
+						"0.0": [42.5, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0.77717, 0.14495]
+					}
 				},
 				"rightfoot": {
-					"rotation": [2.5, 0, 0]
+					"rotation": {
+						"0.0": [2.5, 0, 0]
+					}
 				},
 				"rightwing": {
-					"rotation": [0, 0, "-32.5+3.5*(math.sin(q.anim_time*90*1))*2"]
+					"rotation": {
+						"0.0": [0, 0, "-32.5+3.5*(math.sin(query.anim_time*90*1))*2"]
+					}
 				},
 				"sleep": {
-					"scale": [0.9, 1, 1]
+					"scale": {
+						"0.0": [0.9, 1, 1]
+					}
 				}
 			}
 		},
@@ -190,43 +252,73 @@
 			"animation_length": 2,
 			"bones": {
 				"jazamon": {
-					"position": [0, -7.775, 0]
+					"position": {
+						"0.0": [0, -7.775, 0]
+					}
 				},
 				"body": {
-					"rotation": [15, 0, 0],
-					"position": [0, 2.12132, 0.70711]
+					"rotation": {
+						"0.0": [15, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 2.12132, 0.70711]
+					}
 				},
 				"head": {
-					"rotation": [45, 0, 0]
+					"rotation": {
+						"0.0": [45, 0, 0]
+					}
 				},
 				"tail": {
-					"rotation": [-32.5, 0, 0]
+					"rotation": {
+						"0.0": [-32.5, 0, 0]
+					}
 				},
 				"leftleg": {
-					"rotation": [-90, 0, 0]
+					"rotation": {
+						"0.0": [-90, 0, 0]
+					}
 				},
 				"leftfoot": {
-					"rotation": [82.5, 0, 0],
-					"position": [0, 0.08022, -1.02765]
+					"rotation": {
+						"0.0": [82.5, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0.08022, -1.02765]
+					}
 				},
 				"leftwing": {
-					"rotation": [0, 0, 57.5]
+					"rotation": {
+						"0.0": [0, 0, 57.5]
+					}
 				},
 				"leftthigh": {
-					"rotation": [7.5, 0, 0]
+					"rotation": {
+						"0.0": [7.5, 0, 0]
+					}
 				},
 				"rightleg": {
-					"rotation": [-90, 0, 0]
+					"rotation": {
+						"0.0": [-90, 0, 0]
+					}
 				},
 				"rightthigh": {
-					"rotation": [7.5, 0, 0]
+					"rotation": {
+						"0.0": [7.5, 0, 0]
+					}
 				},
 				"rightfoot": {
-					"rotation": [82.5, 0, 0],
-					"position": [0, 0.08022, -1.02765]
+					"rotation": {
+						"0.0": [82.5, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0.08022, -1.02765]
+					}
 				},
 				"rightwing": {
-					"rotation": [0, 0, -57.5]
+					"rotation": {
+						"0.0": [0, 0, -57.5]
+					}
 				}
 			}
 		},
@@ -379,7 +471,9 @@
 					}
 				},
 				"sleep": {
-					"scale": [0.9, 1, 1]
+					"scale": {
+						"0.0": [0.9, 1, 1]
+					}
 				}
 			}
 		},
@@ -520,7 +614,9 @@
 					}
 				},
 				"sleep": {
-					"scale": [0.8, 1, 1]
+					"scale": {
+						"0.0": [0.8, 1, 1]
+					}
 				}
 			}
 		}
