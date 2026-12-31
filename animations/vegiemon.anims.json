@@ -1,7 +1,7 @@
 {
 	"format_version": "1.8.0",
 	"animations": {
-		"animation.vegiemon.idle": {
+		"idle": {
 			"loop": true,
 			"animation_length": 2,
 			"bones": {
@@ -35,7 +35,7 @@
 				}
 			}
 		},
-		"animation.vegiemon.walk": {
+		"walk": {
 			"loop": true,
 			"animation_length": 1,
 			"bones": {
@@ -334,7 +334,7 @@
 				}
 			}
 		},
-		"animation.vegiemon.sit": {
+		"sit": {
 			"loop": true,
 			"animation_length": 1.5417,
 			"bones": {
@@ -361,7 +361,7 @@
 				}
 			}
 		},
-		"animation.vegiemon.sleep": {
+		"sleep": {
 			"loop": true,
 			"animation_length": 1.5417,
 			"bones": {
@@ -385,7 +385,7 @@
 				}
 			}
 		},
-		"animation.vegiemon.attack": {
+		"attack": {
 			"loop": true,
 			"animation_length": 1,
 			"bones": {
@@ -498,7 +498,7 @@
 				}
 			}
 		},
-		"animation.vegiemon.shoot": {
+		"shoot": {
 			"loop": true,
 			"animation_length": 1.75,
 			"bones": {
